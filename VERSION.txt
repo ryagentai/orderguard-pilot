@@ -1,0 +1,3 @@
+v8 source archive SHA256: 00ed4e8112f1ba67ec27df91ae8b06f1a97688b5010f937b178d73119865ac66
+Original offline.html SHA256: b9baa6bb9260eda586758d76c12b2b8affa2ce6b81400a3fd413a8cdf2978d3a
+Original archive and independent test log retained in OrderGuard library. Published index.html requires byte-level verification before live use.
